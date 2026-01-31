@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Valentine for Vernessa</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to bottom right, #ff99cc, #ff3366);
+      color: white;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 50px;
+      font-size: 2.5em;
+      text-shadow: 2px 2px #b30059;
+    }
+
+    .buttons {
+      margin-top: 40px;
+    }
+
+    button {
+      padding: 15px 30px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.3s;
+    }
+
+    #yesBtn {
+      background-color: #ff1a75;
+      color: white;
+    }
+
+    #noBtn {
+      background-color: #999;
+      color: white;
+      position: absolute;
+    }
+
+    /* Balloon animation */
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: radial-gradient(circle at 30% 30%, #ff6699, #cc0066);
+      border-radius: 50% 50% 50% 50%;
+      animation: float 10s infinite ease-in-out;
+    }
+
+    .balloon::after {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 40px;
+      background: white;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0) translateX(0); }
+      50% { transform: translateY(-500px) translateX(20px); }
+      100% { transform: translateY(-1000px) translateX(-20px); }
+    }
+
+    /* Realistic white tulip decorations */
+    .flower-wrap {
+      position: absolute;
+      bottom: 0;
+      width: 80px;
+      height: 180px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .stem {
+      width: 6px;
+      height: 120px;
+      background: linear-gradient(to top, #006600, #00cc00);
+      position: relative;
+    }
+
+    .leaf {
+      position: absolute;
+      bottom: 20px;
+      width: 40px;
+      height: 80px;
+      background: linear-gradient(to right, #009900, #00cc66);
+      border-radius: 0 80% 0 80%;
+      transform: rotate(-20deg);
+      left: -20px;
+    }
+
+    .leaf.right {
+      transform: rotate(20deg);
+      left: auto;
+      right: -20px;
+    }
+
+    .flower-head {
+      position: relative;
+      width: 60px;
+      height: 60px;
+      background: radial-gradient(circle at 30% 30%, #ffffff, #e6e6e6);
+      border-radius: 50% 50% 40% 40%;
+      margin-bottom: 5px;
+    }
+
+    .petal {
+      position: absolute;
+      width: 30px;
+      height: 50px;
+      background: radial-gradient(circle at 30% 30%, #ffffff, #f2f2f2);
+      border-radius: 50% 50% 0 0;
+      top: -5px;
+    }
+
+    .petal.left { left: -5px; transform: rotate(-15deg); }
+    .petal.right { right: -5px; transform: rotate(15deg); }
+    .petal.center { left: 15px; }
+
+    /* Confetti */
+    .confetti {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      background-color: yellow;
+      animation: fall 2s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(500px) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Mobile optimization */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 1.8em;
+      }
+      button {
+        font-size: 1em;
+        padding: 10px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Vernessa, will you be my Valentine?</h1>
+  <div class="buttons">
+    <button id="yesBtn">Yes 💖</button>
+    <button id="noBtn">No 💔</button>
+  </div>
+
+  <!-- Balloons -->
+  <div class="balloon" style="left:10%; animation-delay:0s;"></div>
+  <div class="balloon" style="left:30%; animation-delay:2s;"></div>
+  <div class="balloon" style="left:50%; animation-delay:4s;"></div>
+  <div class="balloon" style="left:70%; animation-delay:6s;"></div>
+  <div class="balloon" style="left:90%; animation-delay:8s;"></div>
+
+  <!-- Realistic Flowers -->
+  <div class="flower-wrap" style="left:15%;">
+    <div class="flower-head">
+      <div class="petal left"></div>
+      <div class="petal center"></div>
+      <div class="petal right"></div>
+    </div>
+    <div class="stem">
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+  </div>
+
+  <div class="flower-wrap" style="left:35%;">
+    <div class="flower-head">
+      <div class="petal left"></div>
+      <div class="petal center"></div>
+      <div class="petal right"></div>
+    </div>
+    <div class="stem">
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+  </div>
+
+  <div class="flower-wrap" style="left:55%;">
+    <div class="flower-head">
+      <div class="petal left"></div>
+      <div class="petal center"></div>
+      <div class="petal right"></div>
+    </div>
+    <div class="stem">
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+  </div>
+
+  <div class="flower-wrap" style="left:75%;">
+    <div class="flower-head">
+      <div class="petal left"></div>
+      <div class="petal center"></div>
+      <div class="petal right"></div>
+    </div>
+    <div class="stem">
+      <div class="leaf"></div>
+      <div class="leaf right"></div>
+    </div>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById('yesBtn');
+    const noBtn = document.getElementById('noBtn');
+
+    yesBtn.addEventListener('click', () => {
+      for (let i = 0; i < 30; i++) {
+        const confetti = document.createElement('div');
+        confetti.classList.add('confetti');
+        confetti.style.left = Math.random() * window.innerWidth + 'px';
+        confetti.style.top = Math.random() * window.innerHeight/2 + 'px';
+        confetti.style.backgroundColor = ['#ff0','#0ff','#f0f','#0f0','#f00'][Math.floor(Math.random()*5)];
+        confetti.style.animationDuration = (Math.random()*2+1) + 's';
+        document.body.appendChild(confetti);
+        setTimeout(() => confetti.remove(), 3000);
+      }
+      alert("Yay! 💕 Vernessa said YES!");
+    });
+
+    // Make "No" button run away
+    noBtn.addEventListener('mouseover', () => {
+      const x = Math.random() * (window.innerWidth - noBtn.offsetWidth);
+      const y = Math.random() * (window.innerHeight - noBtn.offsetHeight);
+      noBtn.style.left = x + 'px';
+      noBtn.style.top = y + 'px';
+    });
+  </script>
+</body>
+</html>
